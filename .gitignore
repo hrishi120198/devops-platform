@@ -1,0 +1,25 @@
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Local Helm overrides
+values.local.yaml
+
+# Environment files
+.env
+
+# Private keys
+*.pem
+*.key
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# macOS
+.DS_Store

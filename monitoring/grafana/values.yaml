@@ -1,0 +1,10 @@
+grafana:
+  adminUser: admin
+  adminPassword: Hrishi@123
+
+  service:
+    type: NodePort
+    nodePort: 30080
+
+  ingress:
+    enabled: false
